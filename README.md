@@ -1,6 +1,6 @@
 ### Welcome
 
-Below are collections of code I've published to allow me to use at companies I've worked with/for without loosing my intellectual property.
+Below are collections of code I've published to allow me to use at companies I've worked with/for without losing my intellectual property.
 
 I've been a professional computer programmer since the late '70s.
 I read about UNIX and the C programming language and looked for a way to use them.
